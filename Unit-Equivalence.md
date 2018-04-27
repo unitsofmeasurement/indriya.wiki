@@ -7,6 +7,7 @@
 - Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different parameter values.
 
 # The 'Word Problem'
+[Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics))
 //TODO Term Rewriting, Normal-Form
 
 # Implementing a Normal-Form
