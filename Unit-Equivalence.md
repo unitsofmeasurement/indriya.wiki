@@ -26,13 +26,13 @@ Composition table, yielding a normal-form.
 `#` ... Omitted due to symmetry `typeOf(a ○ b) ≡ typeOf(b ○ a)`
  
 ID ... IDENTITY `x -> x`  
-POWER ... PowersOfIntConverter `x -> x`  
-RATIONAL ... RationalConverter `x -> x`  
-PI ... PowersOfPiConverter `x -> x`  
-MULTIPLY ... MultiplyConverter `x -> x`  
-ADD ... AddConverter `x -> x`  
-LOG ... LogConverter `x -> x`  
-EXP ... ExpConverter `x -> x`  
+POWER ... PowersOfIntConverter `x -> x * base^exponent`  
+RATIONAL ... RationalConverter `x -> x * dividend/divisor`  
+PI ... PowersOfPiConverter `x -> x * π^exponent`  
+MULTIPLY ... MultiplyConverter `x -> x * factor`  
+ADD ... AddConverter `x -> x + offset`  
+LOG ... LogConverter `x -> x -> log(base, x)`  
+EXP ... ExpConverter `x -> x -> base^x`  
 
 
 COMP ... composition `(a, b) -> a ○ b`  
