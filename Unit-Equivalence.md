@@ -4,7 +4,7 @@
 - Instances of `Unit` must hold an instance of `UnitConverter`.
 - `UnitConverters` represent transformations.
 - `UnitConverters` allow composition, such that composing 2 `UnitConverters` is equivalent to composing their transformation functions.
-- Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different prefix.
+- Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different parameter values.
 
 # The 'Word Problem'
 //TODO Term Rewriting, Normal-Form
