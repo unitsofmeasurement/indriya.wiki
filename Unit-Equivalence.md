@@ -1,18 +1,21 @@
 # Quick Facts
 
-- Two Units (of the same quantity) are equivalent if by replacing one with the other you achieve equivalent numerical results when doing quantity calculus.
+- Two Units (of the same quantity) are equivalent if by replacing one with the other one achieves equivalent numerical results with quantity calculus.
 - Instances of `Unit` must hold an instance of `UnitConverter`.
 - `UnitConverters` represent transformations.
 - `UnitConverters` allow composition, such that composing 2 `UnitConverters` is equivalent to composing their transformation functions.
 - Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different parameter values.
 
 # The 'Word Problem'
-[Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics))
+References: [Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics))  
 //TODO Term Rewriting, Normal-Form
+
+# Decide-ability of 'Equivalence'
+//TODO can not always be decided, we can only check whether two sequences of transformations (when in 'normal-form') represent the same transformation ...
 
 # Implementing a Normal-Form
 
-Composition table, yielding a normal-form.
+## Composition table, yielding a normal-form.
 
 | NormalFormOrder | Composition | POWER | RATIONAL | MULTIPLY | PI | ADD | LOG | EXP |
 |-----------------|-------------|---------------------------------------------------|-------------------------------------------------------------------------------------------|----------|-----|------|------|------|
@@ -41,3 +44,9 @@ LBO ... composition with order (lower base first)
      `(a, b) -> sort(a, b).first ○ sort(a, b).last`  
 NFO ... composition with order (lower normal-form-order first)  
      `(a, b) -> sort(a, b).first ○ sort(a, b).last`  
+
+## Composition Examples
+//TODO examples and their Normal-Form
+
+## Implementing a Simplifier, that produces a Normal-Form
+//TODO pseudo code of the solve algorithm
