@@ -31,8 +31,8 @@ RATIONAL ... RationalConverter `x -> x * dividend/divisor`
 PI ... PowersOfPiConverter `x -> x * π^exponent`  
 MULTIPLY ... MultiplyConverter `x -> x * factor`  
 ADD ... AddConverter `x -> x + offset`  
-LOG ... LogConverter `x -> x -> log(base, x)`  
-EXP ... ExpConverter `x -> x -> base^x`  
+LOG ... LogConverter `x -> log(base, x)`, or if(base=Math.E) `x -> ln(x)`  
+EXP ... ExpConverter `x -> base^x`, or if(base=Math.E) `x -> e^x`  
 
 
 COMP ... composition `(a, b) -> a ○ b`  
