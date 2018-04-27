@@ -2,7 +2,7 @@
 
 - Two Units (of the same quantity) are equivalent if by replacing one with the other one achieves equivalent numerical results with quantity calculus.
 - Instances of `Unit` must hold an instance of `UnitConverter`.
-- `UnitConverters` represent transformations.
+- `UnitConverters` represent transformations `x -> f(x)`.
 - `UnitConverters` allow composition, such that composing 2 `UnitConverters` is equivalent to composing their transformation functions.
 - Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different parameter values.
 
