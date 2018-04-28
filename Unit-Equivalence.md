@@ -72,7 +72,7 @@ Also note from the mixed example above that equivalence of these `Add(3) ○ Mul
 Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X and Y represent a multiplication transformation, then these two might always be swapped within a sequence, provided X and Y are consecutive:  
 `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn ≡ C0 ○ C1 ○ ... ○ Y ○ X ○ ... Cn`
 
-The same applies to the addition transformation, but at he time of writing, we have only one such implemented.
+The same applies to the addition transformation, but at the time of writing, we have only one such implemented.
 
 ## Implementing a Simplifier, that produces a Normal-Form
 //TODO pseudo code of the solve algorithm
