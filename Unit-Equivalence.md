@@ -47,7 +47,25 @@ NFO ... composition with order (lower normal-form-order first)
      `(a, b) -> sort(a, b).first ○ sort(a, b).last`  
 
 ## Composition Examples
-//TODO examples and their Normal-Form
+
+Suppose `Add(3) ○ Add(2) ≡ x -> (x + 3) + 2 = x + 5` which can be simplified to
+`Add(5)`, meaning that the original and the simplified composition are equivalent. We conclude that for the Add transformation we can always simplify `Add(r) ○ Add(s) ≡ Add(r + s)`.
+
+Suppose `Mul(3) ○ Mul(2) ≡ x -> (x * 3) * 2 = x * (3 * 2)` which can be simplified to
+`Mul(6)`, meaning that the original and the simplified composition are equivalent. We conclude that for the Mul transformation we can always simplify `Mul(r) ○ Mul(s) ≡ Mul(r * s)`.
+
+Suppose `Add(3) ○ Mul(2) ○ Add(-7) ≡ x -> ( (x + 3) * 2 ) -7 = 2x - 1` which can be simplified to
+`Mul(2) ○ Add(-1)`, meaning that the original and the simplified composition are equivalent. However this requires algebraic simplification, which we don't implement. Instead we say the composition `Add(3) ○ Mul(2) ○ Add(-7)` can not be further simplified by 'standard' means and hence is a normal-form.
+
+Given the composition lookup table above, we define for every pair of transformations how to generate the composition result.
+
+Suppose `Power(10^3) ○ Rational(20/1) ≡ x -> (x * 10^3) * 20` which according to the lookup table results in `Rational(20000/1)`, which can not be further simplified and hence is a normal-form.
+
+Suppose we swap the order of the previous to `Rational(20/1) ○ Power(10^3) ≡ x -> (x * 20) * 10^3` which according to the lookup table also results in `Rational(20000/1)`, which can not be further simplified and hence is a normal-form.
+
+Given the 2 previous examples we can now state that `Power(10^3) ○ Rational(20/1) ≡ Rational(20/1) ○ Power(10^3)` because both simplify (by using the lookup table) to the same normal-form.
+
+Also note from the mixed example above that equivalence of these `Add(3) ○ Mul(2) ○ Add(-7) ≡ Mul(2) ○ Add(-1)` is given, but since the left-hand side and the right-hand side resolve to different normal-forms, the check for equivalence will be negative.
 
 ## Implementing a Simplifier, that produces a Normal-Form
 //TODO pseudo code of the solve algorithm
