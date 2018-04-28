@@ -67,5 +67,10 @@ Given the 2 previous examples we can now state that `Power(10^3) ○ Rational(20
 
 Also note from the mixed example above that equivalence of these `Add(3) ○ Mul(2) ○ Add(-7) ≡ Mul(2) ○ Add(-1)` is given, but since the left-hand side and the right-hand side resolve to different normal-forms, the check for equivalence will be negative.
 
+## Commutativity of Multiplication Compositions
+
+Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X and Y represent a multiplication transformation, then these two might always be swapped within a sequence, provided they are consecutive:  
+`C0 ○ C1 ○ ... ○ Y ○ X ○ ... Cn`
+
 ## Implementing a Simplifier, that produces a Normal-Form
 //TODO pseudo code of the solve algorithm
