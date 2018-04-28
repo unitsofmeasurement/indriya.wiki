@@ -69,7 +69,7 @@ Also note from the mixed example above that equivalence of these `Add(3) ○ Mul
 
 ## Commutativity of Multiplication Compositions
 
-Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X and Y represent a multiplication transformation, then these two might always be swapped within a sequence, provided X and Y are consecutive:  
+Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X and Y represent a multiplication transformation, then X and Y might always be swapped within a sequence, provided X and Y are consecutive:  
 `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn ≡ C0 ○ C1 ○ ... ○ Y ○ X ○ ... Cn`
 
 The same applies to the addition transformation, but at the time of writing, we have only one such implemented.
