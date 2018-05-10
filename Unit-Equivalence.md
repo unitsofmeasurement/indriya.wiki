@@ -16,7 +16,7 @@ References: [Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics)
 
 # Implementing a Normal-Form
 
-## Composition table, yielding a normal-form.
+## Composition Table
 
 | NormalFormOrder | Composition | POWER | RATIONAL | PI | MULTIPLY | ADD | LOG | EXP |
 |-----------------|-------------|---------------------------------------------------|-------------------------------------------------------------------------------------------|----------|-----|------|------|------|
@@ -46,7 +46,17 @@ LBO ... composition with order (lower base first)
 NFO ... composition with order (lower normal-form-order first)  
      `(a, b) -> sort(a, b).first ○ sort(a, b).last`  
 
+## Simplification Rules
+1. `Mul(r) ○ Add(s) ○ Mul(t) ≡ Mul(r * t) ○ Add(s * t)`
+1. `Add(r) ○ Mul(s) ○ Add(t) ≡ Mul(s) ○ Add(r * s + t)`
+
+Proof
+1. `Mul(r) ○ Add(s) ○ Mul(t) ≡ x -> ( (x * r) + s ) * t = x r t + s t ≡ Mul(r * t) ○ Add(s * t)`
+1. `Add(r) ○ Mul(s) ○ Add(t) ≡ x -> ( (x + r) * s ) + t = x s + r s + t ≡ Mul(s) ○ Add(r * s + t)`
+
 ## Composition Examples
+
+Given the composition lookup table above, we define for every pair of transformations how to derive the composition result.
 
 Suppose `Add(3) ○ Add(2) ≡ x -> (x + 3) + 2 = x + 5` which can be simplified to
 `Add(5)`, meaning that the original and the simplified composition are equivalent. We conclude that for the Add transformation we can always simplify `Add(r) ○ Add(s) ≡ Add(r + s)`.
@@ -55,24 +65,20 @@ Suppose `Mul(3) ○ Mul(2) ≡ x -> (x * 3) * 2 = x * (3 * 2)` which can be simp
 `Mul(6)`, meaning that the original and the simplified composition are equivalent. We conclude that for the Mul transformation we can always simplify `Mul(r) ○ Mul(s) ≡ Mul(r * s)`.
 
 Suppose `Add(3) ○ Mul(2) ○ Add(-7) ≡ x -> ( (x + 3) * 2 ) -7 = 2x - 1` which can be simplified to
-`Mul(2) ○ Add(-1)`, meaning that the original and the simplified composition are equivalent. However this requires algebraic simplification, which we don't implement. Instead we say the composition `Add(3) ○ Mul(2) ○ Add(-7)` can not be further simplified by 'standard' means and hence is a normal-form.
-
-Given the composition lookup table above, we define for every pair of transformations how to generate the composition result.
+`Mul(2) ○ Add(-1)`, meaning that the original and the simplified composition are equivalent (see _Simplification Rules_ above).
 
 Suppose `Power(10^3) ○ Rational(20/1) ≡ x -> (x * 10^3) * 20` which according to the lookup table results in `Rational(20000/1)`, which can not be further simplified and hence is a normal-form.
 
 Suppose we swap the order of the previous to `Rational(20/1) ○ Power(10^3) ≡ x -> (x * 20) * 10^3` which according to the lookup table also results in `Rational(20000/1)`, which can not be further simplified and hence is a normal-form.
 
-Given the 2 previous examples we can now state that `Power(10^3) ○ Rational(20/1) ≡ Rational(20/1) ○ Power(10^3)` because both simplify (by using the lookup table) to the same normal-form.
+Given the 2 previous examples we can now state the equivalence `Power(10^3) ○ Rational(20/1) ≡ Rational(20/1) ○ Power(10^3)` because both simplify (by using the lookup table) to the same normal-form.
 
-Also note from the mixed example above that equivalence of these `Add(3) ○ Mul(2) ○ Add(-7) ≡ Mul(2) ○ Add(-1)` is given, but since the left-hand side and the right-hand side resolve to different normal-forms, the check for equivalence will be negative.
-
-## Commutativity of Multiplication Compositions
+## Commutativity of Addition and Multiplication Compositions
 
 Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X and Y represent a multiplication transformation, then X and Y might always be swapped within a sequence, provided X and Y are consecutive:  
 `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn ≡ C0 ○ C1 ○ ... ○ Y ○ X ○ ... Cn`
 
-The same applies to the addition transformation, but at the time of writing, we have only one such implemented.
+The same applies to the addition transformation.
 
 ## Implementing a Simplifier, that produces a Normal-Form
 //TODO pseudo code of the solve algorithm
