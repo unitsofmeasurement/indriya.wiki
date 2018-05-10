@@ -80,5 +80,5 @@ Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X a
 
 The same applies to the addition transformation.
 
-## Implementing a Simplifier, that produces a Normal-Form
+## Implementing a Simplifier
 //TODO pseudo code of the solve algorithm
