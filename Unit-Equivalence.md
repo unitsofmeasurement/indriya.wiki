@@ -31,9 +31,9 @@ References: [Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics)
 `#` ... Omitted due to symmetry `typeOf(a ○ b) ≡ typeOf(b ○ a)`
  
 ID ... IDENTITY `x -> x`  
-POWER ... PowersOfIntConverter `x -> x * base^exponent`  
+POWER ... PowerOfIntConverter `x -> x * base^exponent`  
 RATIONAL ... RationalConverter `x -> x * dividend/divisor`  
-PI ... PowersOfPiConverter `x -> x * π^exponent`  
+PI ... PowerOfPiConverter `x -> x * π^exponent`  
 MULTIPLY ... MultiplyConverter `x -> x * factor`  
 ADD ... AddConverter `x -> x + offset`  
 LOG ... LogConverter `x -> log(base, x)`, or if(base=Math.E) `x -> ln(x)`  
