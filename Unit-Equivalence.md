@@ -18,12 +18,12 @@ References: [Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics)
 
 ## Composition table, yielding a normal-form.
 
-| NormalFormOrder | Composition | POWER | RATIONAL | MULTIPLY | PI | ADD | LOG | EXP |
+| NormalFormOrder | Composition | POWER | RATIONAL | PI | MULTIPLY | ADD | LOG | EXP |
 |-----------------|-------------|---------------------------------------------------|-------------------------------------------------------------------------------------------|----------|-----|------|------|------|
 | 1 | POWER | If same base → POWER, Else → LBO | RATIONAL | NFO | NFO | COMP | COMP | COMP |
 | 2 | RATIONAL | # | RATIONAL | NFO | NFO | COMP | COMP | COMP |
-| 4 | MULTIPLY | # | # | MULTIPLY | NFO | COMP | COMP | COMP |
-| 3 | PI | # | # | # | PI | COMP | COMP | COMP |
+| 3 | PI | # | # | PI | NFO | COMP | COMP | COMP |
+| 4 | MULTIPLY | # | # | # | MULTIPLY | COMP | COMP | COMP |
 | 5 | ADD | # | # | # | # | ADD | COMP | COMP |
 | 6 | LOG | # | # | # | # | # | COMP | ID |
 | 7 | EXP | # | # | # | # | # | # | COMP |
