@@ -53,7 +53,7 @@ Alternatives rules can be proposed. If we can not find an arithmetic law violate
 
 ## 7. Consequences of arithmetically consistent rules
 
-Acknowledge that the consequence of applying arithmetically consistent operations _without API change_ is that 1°C + 2°C = 276.15°C and 2*1°C = 275.15°C. Acknowledge there is no arithmetically consistent alternative found so far. Acknowledge that even if counter-intuitive, this is an unavoidable mathematical consequence _unless we change the API_.
+Acknowledge that the consequence of applying arithmetically consistent operations _without API change_ is that 1°C + 2°C = 276.15°C and 2*1°C = 275.15°C. Acknowledge that there is no arithmetically consistent alternative found so far. Acknowledge that even if counter-intuitive, this is an unavoidable mathematical consequence _unless we change the API_.
 
 **Note:** while counter-intuitive, above-cited consequences on temperature measurements are actually consistent with thermodynamic laws.
 
