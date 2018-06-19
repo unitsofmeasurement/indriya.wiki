@@ -1,6 +1,6 @@
 # Arithmetic operations on Quantity
 
-This is a request to verify that the group agrees on the following points. I suggest to verify if we have agreement in the order below (e.g. is is useless to move to item 5 if we don't agree on item 4):
+This is a request to verify that the group agrees on the following points. I suggest to verify if we have agreement in the order below (e.g. it is useless to move to item 5 if we don't agree on item 4):
 
 
 ## 1. Definition of "quantity equality"
