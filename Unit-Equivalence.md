@@ -85,7 +85,7 @@ Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X a
 The same applies to the addition transformation.
 
 ## Implementing a 'Normal-Form' yielding Composition Algorithm
-Given a sequence of transformations (eg. `Add(3) ○ Mul(2) ○ Mul(-1) ○ Add(-7)` ), where order matters, we form a permutation group of all allowed permutations 'reachable' through 'allowed' swapping of transformations within this sequence.
+Given a sequence of transformations (eg. `Add(3) ○ Mul(2) ○ Mul(-1) ○ Add(-7)` ), where order matters, we form a permutation group of all permutations 'reachable' through 'allowed' swapping of transformations within this sequence.
 
 Swapping is allowed for 2 consecutive transformations (a, b) that commute with each other (`a o b === b o a`).
 
