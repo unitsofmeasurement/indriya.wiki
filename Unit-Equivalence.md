@@ -8,11 +8,15 @@ given `f: x->f(x), g: x->g(x)`, then `f ○ g ≡ x->g(f(x))`.
 - Two `UnitConverters` of same type can be equivalent but are not in general, e.g. they may not be equivalent because of different parameter values.
 
 # The 'Word Problem'
-References: [Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics))  
-//TODO Term Rewriting, Normal-Form
+For in-depth material on 'Term Rewriting' and 'Normal-Form' we refer to
+[Wikipedia](https://en.wikipedia.org/wiki/Word_problem_(mathematics))  
 
 # Decide-ability of 'Equivalence'
-//TODO can not always be decided, we can only check whether two sequences of transformations (when in 'normal-form') represent the same transformation ...
+Given two unit-conversions (where each generally speaking is a sequence of transformation steps), it cannot always be decided, whether these are equivalent. We can only check whether two sequences of transformations can be reduced to the 'same' (equal) 'Normal-Form'.
+
+Take for example `Add(3) ○ Mul(2) ○ Add(-7) === Mul(2) ○ Add(-1)`, where the left sequence of transformations is mathematically speaking equivalent to the right sequence of transformations. But due to limitations of transformation composition algorithms, these two might have different 'Normal-Forms', such that a check for equality results in `false`, while it should be `true`.
+
+We conclude that equivalence checks might be wrong if they result in `false`, but on the other hand they are guaranteed to be right, if they results in `true`.
 
 # Implementing a Normal-Form
 
