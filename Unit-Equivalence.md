@@ -84,5 +84,12 @@ Suppose a composition `C0 ○ C1 ○ ... ○ X ○ Y ○ ... Cn`. Given that X a
 
 The same applies to the addition transformation.
 
-## Implementing a Simplifier
-//TODO pseudo code of the solve algorithm
+## Implementing a 'Normal-Form' yielding Composition Algorithm
+Given a sequence of transformations (eg. `Add(3) ○ Mul(2) ○ Mul(-1) ○ Add(-7)` ), where order matters, we form a permutation group of all allowed permutations 'reachable' through 'allowed' swapping of transformations within this sequence.
+
+Swapping is allowed for 2 consecutive transformations (a, b) that commute with each other (`a o b === b o a`).
+
+We search this permutation group for any sequence of transformations, that allows simplification:
+For every pair of consecutive transformations within a sequence, check whether a simplification is possible, then apply simplification and start over until no more simplification is found.
+
+Finally sort according to normal-form order.
