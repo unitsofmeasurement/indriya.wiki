@@ -1,7 +1,7 @@
 Exemplified with `Temperature` but applies more generally. Assuming ArithmeticCharacteristics(UNIFIED, ABSOLUTE, DIFFERENCE) being a property of Quantity.
 
 ```
-public enum ArithmeticCharacteristics {
+public enum ArithmeticCharacteristic {
 
   /** no arithmetic distinction is made between absolute or difference on quantities having 
    * UNIFIED characteristics, eg. any quantity of unit KELVIN
