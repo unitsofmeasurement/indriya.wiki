@@ -32,7 +32,7 @@ Let
 * toUnified(A) -> U ... toUnified( 0°C_abs ) = 273.15 K
 * toUnified(D) -> U ... toUnified( 1°C_dif ) = 1 K
 
-## Quantity operations
+## Quantity Operations
 
 Assuming commutativity of addition and multiplication, and let 
 `X - Y === X + (-1 * Y)`
