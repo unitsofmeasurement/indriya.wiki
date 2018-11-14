@@ -33,7 +33,7 @@ Let
 * `D * U -> yields unit K²` ... by converting operands to Unified = Kelvin
 * `U * U -> yields unit K²` ... 5K * 2K = 10K² 
 ***
-* `D / D -> scalar` ... 10°C_dif / 2°C_dif = 5°C_dif
+* `D / D -> scalar` ... 10°C_dif / 2°C_dif = 5
 * `U / U -> scalar` ... 10K / 2K = 5
 ***
 * `A / A -> scalar` ... by converting operands to Unified = Kelvin
