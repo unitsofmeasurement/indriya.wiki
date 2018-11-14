@@ -16,26 +16,26 @@ Let
 * A ± A -> A ... 0°C_abs + 0°C_abs = 273.15°C_abs
 * A ± D -> A ... 2°C_abs + 3°C_dif = 5°C_abs
 * D ± D -> D ... 2°C_dif + 3°C_dif = 5°C_dif
-
+***
 * U ± U -> U ... 1K + 2K = 3K
 * A ± U -> U ... 0°C_abs + 0K = 273.15K ... breaks with the convention, that first operand gives the result's unit
 * D ± U -> U ... 0°C_dif + 0K = 0K ... breaks with the convention, that first operand gives the result's unit
-
+***
 * A * scalar -> A ... 0°C_abs * 2 = 273.15°C_abs
 * D * scalar -> D ... 5°C_dif * 2 = 10°C_dif
 * U * scalar -> U ... 5K * 2 = 10K
-
+***
 * A * A -> yields unit K² ... by converting operands to Unified = Kelvin
 * D * D -> yields unit K² ... by converting operands to Unified = Kelvin
 * A * D -> yields unit K² ... by converting operands to Unified = Kelvin
-
+***
 * A * U -> yields unit K² ... by converting operands to Unified = Kelvin
 * D * U -> yields unit K² ... by converting operands to Unified = Kelvin
 * U * U -> yields unit K² ... 5K * 2K = 10K² 
-
+***
 * D / D -> scalar ... 10°C_dif / 2°C_dif = 5°C_dif
 * U / U -> scalar ... 10K / 2K = 5
-
+***
 * A / A -> scalar ... by converting operands to Unified = Kelvin
 * A / D -> scalar ... by converting operands to Unified = Kelvin
 * D / A -> scalar ... by converting operands to Unified = Kelvin
@@ -43,5 +43,5 @@ Let
 * D / U -> scalar ... by converting operands to Unified = Kelvin
 * U / D -> scalar ... by converting operands to Unified = Kelvin
 * U / A -> scalar ... by converting operands to Unified = Kelvin
-
+***
 
