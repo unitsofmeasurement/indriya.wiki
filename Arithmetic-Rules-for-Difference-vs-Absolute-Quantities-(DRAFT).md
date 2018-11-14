@@ -42,8 +42,10 @@ Assuming commutativity of addition and multiplication, and let
 `D ± D -> D` ... 2°C_dif + 3°C_dif = 5°C_dif  
    
 `U ± U -> U` ... 1K + 2K = 3K   
-`A ± U -> U` ... 0°C_abs + 0K = 273.15K ... breaks with the convention, that first operand gives the result's unit  
-`D ± U -> U` ... 0°C_dif + 0K = 0K ... breaks with the convention, that first operand gives the result's unit  
+`A ± U -> U` ... 0°C_abs + 0K = 273.15K  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: breaks with the convention, that first operand gives the result's unit  
+`D ± U -> U` ... 0°C_dif + 0K = 0K  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: breaks with the convention, that first operand gives the result's unit  
   
 `A * scalar` -> A ... 0°C_abs * 2 = 273.15°C_abs  
 `D * scalar` -> D ... 5°C_dif * 2 = 10°C_dif  
@@ -57,7 +59,8 @@ Assuming commutativity of addition and multiplication, and let
 `D * U -> yields unit K²` ... by converting operands to Unified = Kelvin  
 `U * U -> yields unit K²` ... 5K * 2K = 10K²   
   
-`D / D -> scalar` ... 10°C_dif / 2°C_dif = 5 ... Note: same result as if by converting operands to Unified  
+`D / D -> scalar` ... 10°C_dif / 2°C_dif = 5  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: same result as if by converting operands to Unified  
 `U / U -> scalar` ... 10K / 2K = 5  
   
 `A / A -> scalar` ... by converting operands to Unified = Kelvin  
@@ -68,7 +71,9 @@ Assuming commutativity of addition and multiplication, and let
 `U / D -> scalar` ... by converting operands to Unified = Kelvin  
 `U / A -> scalar` ... by converting operands to Unified = Kelvin  
   
-`1 / A -> yields unit 1/K` ... by converting operand to Unified = Kelvin, is consistent with A/A, D/A and U/A  
-`1 / D -> yields unit 1/K` ... by converting operand to Unified = Kelvin, needs to be consistent with A/D, D/D and U/D (which it is, I guess)  
+`1 / A -> yields unit 1/K` ... by converting operand to Unified = Kelvin  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: is consistent with A/A, D/A and U/A  
+`1 / D -> yields unit 1/K` ... by converting operand to Unified = Kelvin  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: needs to be consistent with A/D, D/D and U/D (which it is, I guess)  
 `1 / U -> yields unit 1/K`  
   
