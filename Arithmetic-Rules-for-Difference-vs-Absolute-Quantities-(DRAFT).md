@@ -47,9 +47,9 @@ Assuming commutativity of addition and multiplication, and let
 `D ± U -> U` ... 0°C_dif + 0K = 0K  
 &nbsp;&nbsp;&nbsp;&nbsp; Note: breaks with the convention, that first operand gives the result's unit  
   
-`A * scalar` -> A ... 0°C_abs * 2 = 273.15°C_abs  
-`D * scalar` -> D ... 5°C_dif * 2 = 10°C_dif  
-`U * scalar` -> U ... 5K * 2 = 10K  
+`A * scalar -> A` ... 0°C_abs * 2 = 273.15°C_abs  
+`D * scalar -> D` ... 5°C_dif * 2 = 10°C_dif  
+`U * scalar -> U` ... 5K * 2 = 10K  
   
 `A * A -> yields unit K²` ... by converting operands to Unified = Kelvin  
 `D * D -> yields unit K²` ... by converting operands to Unified = Kelvin  
