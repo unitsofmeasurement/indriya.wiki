@@ -1,5 +1,26 @@
 Exemplified with `Temperature` but applies more generally. Assuming ArithmeticCharacteristics(UNIFIED, ABSOLUTE, DIFFERENCE) being a property of Quantity.
 
+```
+public enum ArithmeticCharacteristics {
+
+  /** no arithmetic distinction is made between absolute or difference on quantities having 
+   * UNIFIED characteristics, eg. any quantity of unit KELVIN
+   **/
+  UNIFIED,
+  
+  /** special arithmetic rules apply to quantities having ABSOLUTE characteristics
+   * eg. an absolute quantity of unit CELSIUS
+   **/
+  ABSOLUTE,
+  
+  /** special arithmetic rules apply to quantities having DIFFERENCE characteristics
+   * eg. a difference quantity of unit CELSIUS
+   */
+  DIFFERENCE
+}
+```
+
+
 Let
 * scalar ... a number or dimensionless quantity 
 * A ... absolute Quantity type, exemplified with `CELSIUS`, unit `°C_abs`
