@@ -65,4 +65,7 @@ Let
 * `U / D -> scalar` ... by converting operands to Unified = Kelvin
 * `U / A -> scalar` ... by converting operands to Unified = Kelvin
 ***
-
+* `1 / A -> yields unit 1/K` ... by converting operand to Unified = Kelvin
+* `1 / D -> ???` ... needs to be consistent with A/D, D/D and U/D ... possible???
+* `1 / U -> yields unit 1/K`
+***
