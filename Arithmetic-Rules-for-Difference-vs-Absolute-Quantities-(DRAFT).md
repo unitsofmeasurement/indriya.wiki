@@ -3,17 +3,22 @@ Exemplified with `Temperature` but applies more generally. Assuming ArithmeticCh
 ```
 public enum ArithmeticCharacteristic {
 
-  /** no arithmetic distinction is made between absolute or difference on quantities having 
-   * UNIFIED characteristics, eg. any quantity of unit KELVIN
+  /** No arithmetic distinction is made between absolute or difference on quantities 
+   * having UNIFIED characteristic, because the physical interpretation is agnostic 
+   * to such a distinction. Eg. any quantity of unit KELVIN
    **/
   UNIFIED,
   
-  /** special arithmetic rules apply to quantities having ABSOLUTE characteristics
+  /** Special arithmetic rules apply to quantities having ABSOLUTE characteristic, 
+   * because the physical interpretation does require to distinguish between 
+   * ABSOLUTE vs. DIFFERENCE. <p>
    * eg. an absolute quantity of unit CELSIUS
    **/
   ABSOLUTE,
   
-  /** special arithmetic rules apply to quantities having DIFFERENCE characteristics
+  /** Special arithmetic rules apply to quantities having ABSOLUTE characteristic, 
+   * because the physical interpretation does require to distinguish between 
+   * ABSOLUTE vs. DIFFERENCE. <p>
    * eg. a difference quantity of unit CELSIUS
    */
   DIFFERENCE
