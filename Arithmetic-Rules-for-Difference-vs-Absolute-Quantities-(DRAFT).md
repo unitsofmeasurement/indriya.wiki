@@ -160,9 +160,11 @@ It would be desirable to extend the programming model, such that we can enforce 
 ### Examples utilizing checks at run-time
 `Quantities.getQuantity(5, KELVIN)` ... OK  
 `Quantities.getQuantity(5, KELVIN, ABSOLUTE)` ... IllegalArgumentException  
+`Quantities.getQuantity(5, KELVIN, DIFFERENCE)` ... IllegalArgumentException  
 
 `Quantities.getQuantity(5, CELSIUS)` ... IllegalArgumentException   
 `Quantities.getQuantity(5, CELSIUS, ABSOLUTE)` ... OK  
+`Quantities.getQuantity(5, CELSIUS, DIFFERENCE)` ... OK  
 
 ## API Extension: Quantity Creation 2
 
