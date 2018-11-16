@@ -149,13 +149,20 @@ For convenience and usability a new difference operator (other than Quantity#sub
 
 ## API Extension: Quantity Creation
 
-It would be desirable to extend the programming model, such that we can enforce this policy at compile-time:
+It would be desirable to extend the programming model, such that we can enforce this policy at compile-time, but this example does not:
 
-1) For Unit with fixed characteristic `UNIFIED` use *only*:  
-`ComparableQuantity<Q> Quantities.getQuantity(Number value, Unit<Q> unit)` ... yielding a Quantity of characteristic UNIFIED
+1) For Unit with policy `UNIFIED_ONLY` use:  
+`Quantities.getQuantity(Number, Unit)` ... a Quantity w/ characteristic UNIFIED 
 
-2) For Unit with characteristic of either `ABSOLUTE` or `DIFFERENCE` use *only*:  
-`ComparableQuantity<Q> Quantities.getQuantity(Number value, Unit<Q> unit, ArithmeticCharacteristic characteristic)`
+2) For Unit with policy `ABSOLUTE_OR_DIFFERENCE` use:  
+`Quantities.getQuantity(Number, Unit, ArithmeticCharacteristic)` ... Quantity w/ either ABS. or DIF. characteristic 
+
+### Examples utilizing checks at run-time
+Quantities.getQuantity(5, KELVIN) ... OK  
+Quantities.getQuantity(5, KELVIN, ABSOLUTE) ... IllegalArgumentException  
+
+Quantities.getQuantity(5, CELSIUS) ... IllegalArgumentException   
+Quantities.getQuantity(5, KELVIN, ABSOLUTE) ... OK  
 
 
 
