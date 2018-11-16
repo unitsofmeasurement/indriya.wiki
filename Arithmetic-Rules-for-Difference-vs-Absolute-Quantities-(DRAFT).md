@@ -110,42 +110,42 @@ For convenience and usability a new difference operator (other than Quantity#sub
 
 ## Units and Characteristics
 
-| Class | Unit                        | System Unit | Allowed Characteristic |
+| Class | Unit                        | System Unit | Arithmetic-Policy |
 |--------------------------|--------------|---------|----------------------------------|
-| Dimensionless | AbstractUnit.ONE        |   YES  | UNIFIED |
-| ElectricCurrent | AMPERE                |   YES  | UNIFIED |
+| Dimensionless | AbstractUnit.ONE        |   YES  | UNIFIED_ONLY|
+| ElectricCurrent | AMPERE                |   YES  | UNIFIED_ONLY|
 | LuminousIntensity | CANDELA             |   YES  | ??? |
-| Temperature | KELVIN                    |   YES  | UNIFIED |
-| Temperature | CELSIUS                   |   NO   | ABSOLUTE or DIFFERENCE |
-| Mass | KILOGRAM                         |   YES  | UNIFIED |
-| Length | METRE                          |   YES  | UNIFIED |
-| AmountOfSubstance | MOLE                |   YES  | UNIFIED |
-| Time | SECOND                           |   YES  | UNIFIED |
-| Angle | RADIAN                          |   YES  | UNIFIED |
-| SolidAngle | STERADIAN                  |   YES  | UNIFIED |
-| Frequency | HERTZ                       |   YES  | UNIFIED |
-| Force | NEWTON                          |   YES  | UNIFIED |
-| Pressure | PASCAL                       |   YES  | UNIFIED |
-| Energy | JOULE                          |   YES  | UNIFIED |
-| Power | WATT                            |   YES  | UNIFIED |
-| ElectricCharge | COULOMB                |   YES  | UNIFIED |
-| ElectricPotential | VOLT                |   YES  | UNIFIED |
-| ElectricCapacitance | FARAD             |   YES  | UNIFIED |
-| ElectricResistance | OHM                |   YES  | UNIFIED |
-| ElectricConductance | SIEMENS           |   YES  | UNIFIED |
-| MagneticFlux | WEBER                    |   YES  | UNIFIED |
-| MagneticFluxDensity | TESLA             |   YES  | UNIFIED |
-| ElectricInductance | HENRY              |   YES  | UNIFIED |
+| Temperature | KELVIN                    |   YES  | UNIFIED_ONLY|
+| Temperature | CELSIUS                   |   NO   | ABSOLUTE_OR_DIFFERENCE |
+| Mass | KILOGRAM                         |   YES  | UNIFIED_ONLY|
+| Length | METRE                          |   YES  | UNIFIED_ONLY|
+| AmountOfSubstance | MOLE                |   YES  | UNIFIED_ONLY|
+| Time | SECOND                           |   YES  | UNIFIED_ONLY|
+| Angle | RADIAN                          |   YES  | UNIFIED_ONLY|
+| SolidAngle | STERADIAN                  |   YES  | UNIFIED_ONLY|
+| Frequency | HERTZ                       |   YES  | UNIFIED_ONLY|
+| Force | NEWTON                          |   YES  | UNIFIED_ONLY|
+| Pressure | PASCAL                       |   YES  | UNIFIED_ONLY|
+| Energy | JOULE                          |   YES  | UNIFIED_ONLY|
+| Power | WATT                            |   YES  | UNIFIED_ONLY|
+| ElectricCharge | COULOMB                |   YES  | UNIFIED_ONLY|
+| ElectricPotential | VOLT                |   YES  | UNIFIED_ONLY|
+| ElectricCapacitance | FARAD             |   YES  | UNIFIED_ONLY|
+| ElectricResistance | OHM                |   YES  | UNIFIED_ONLY|
+| ElectricConductance | SIEMENS           |   YES  | UNIFIED_ONLY|
+| MagneticFlux | WEBER                    |   YES  | UNIFIED_ONLY|
+| MagneticFluxDensity | TESLA             |   YES  | UNIFIED_ONLY|
+| ElectricInductance | HENRY              |   YES  | UNIFIED_ONLY|
 | LuminousFlux | LUMEN                    |   YES  | ??? |
 | Illuminance | LUX                       |   YES  | ??? |
 | Radioactivity | BECQUEREL               |   YES  | ??? |
 | RadiationDoseAbsorbed | GRAY            |   YES  | ??? |
 | RadiationDoseEffective | SIEVERT        |   YES  | ??? |
 | CatalyticActivity | KATAL               |   YES  | ??? |
-| Speed | METRE_PER_SECOND                |   YES  | UNIFIED |
-| Acceleration | METRE_PER_SQUARE_SECOND  |   YES  | UNIFIED |
-| Area | SQUARE_METRE                     |   YES  | UNIFIED |
-| Volume | CUBIC_METRE                    |   YES  | UNIFIED |
+| Speed | METRE_PER_SECOND                |   YES  | UNIFIED_ONLY|
+| Acceleration | METRE_PER_SQUARE_SECOND  |   YES  | UNIFIED_ONLY|
+| Area | SQUARE_METRE                     |   YES  | UNIFIED_ONLY|
+| Volume | CUBIC_METRE                    |   YES  | UNIFIED_ONLY|
 
 ## API Extension: Quantity Creation
 
