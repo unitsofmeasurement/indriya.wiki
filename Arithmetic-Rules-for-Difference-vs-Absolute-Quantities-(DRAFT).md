@@ -147,7 +147,7 @@ For convenience and usability a new difference operator (other than Quantity#sub
 | Area | SQUARE_METRE                     |   YES  | UNIFIED_ONLY|
 | Volume | CUBIC_METRE                    |   YES  | UNIFIED_ONLY|
 
-## API Extension: Quantity Creation 
+## API Extension: Quantity Creation 1
 
 It would be desirable to extend the programming model, such that we can enforce this policy at compile-time, but this example does not:
 
@@ -164,7 +164,9 @@ It would be desirable to extend the programming model, such that we can enforce 
 `Quantities.getQuantity(5, CELSIUS)` ... IllegalArgumentException   
 `Quantities.getQuantity(5, CELSIUS, ABSOLUTE)` ... OK  
 
-## API Extension: Quantity Creation w/o exposing the new enums to the API
+## API Extension: Quantity Creation 2
+
+Variant to 'Quantity Creation 1' w/o exposing `ArithmeticCharacteristic` to the public API
 
 1) For Unit with policy `UNIFIED_ONLY` use:  
 `Quantities.getQuantity(Number, Unit)` ... a Quantity w/ characteristic UNIFIED 
