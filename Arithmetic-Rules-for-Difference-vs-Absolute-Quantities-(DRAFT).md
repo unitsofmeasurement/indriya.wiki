@@ -82,51 +82,60 @@ Assuming commutativity of addition and multiplication, and let
 &nbsp;&nbsp;&nbsp;&nbsp; Note: needs to be consistent with A/D, D/D and U/D (which it is, I guess)  
 `1 / U -> yields unit 1/K`  
   
-## API Extension
+## API Extension: Difference Operator
+
 For convenience and usability a new difference operator (other than Quantity#subtract) is required to allow for the intended use-case of generating a DIFFERENCE quantity from 2 ABSOLUTE quantities:  
 `A - A -> D` ... 5°C_abs - 4°C_abs = 1°C_dif  
 &nbsp;&nbsp;&nbsp;&nbsp; Note: new API !
 
 ## Units and Characteristics
 
-### System Units 
+| Class | Unit                        | System Unit | Allowed Characteristic |
+|--------------------------|--------------|---------|----------------------------------|
+| Dimensionless | AbstractUnit.ONE        |   YES  | UNIFIED |
+| ElectricCurrent | AMPERE                |   YES  | UNIFIED |
+| LuminousIntensity | CANDELA             |   YES  | ??? |
+| Temperature | KELVIN                    |   YES  | UNIFIED |
+| Temperature | CELSIUS                   |   NO   | ABSOLUTE or DIFFERENCE |
+| Mass | KILOGRAM                         |   YES  | UNIFIED |
+| Length | METRE                          |   YES  | UNIFIED |
+| AmountOfSubstance | MOLE                |   YES  | UNIFIED |
+| Time | SECOND                           |   YES  | UNIFIED |
+| Angle | RADIAN                          |   YES  | UNIFIED |
+| SolidAngle | STERADIAN                  |   YES  | UNIFIED |
+| Frequency | HERTZ                       |   YES  | UNIFIED |
+| Force | NEWTON                          |   YES  | UNIFIED |
+| Pressure | PASCAL                       |   YES  | UNIFIED |
+| Energy | JOULE                          |   YES  | UNIFIED |
+| Power | WATT                            |   YES  | UNIFIED |
+| ElectricCharge | COULOMB                |   YES  | UNIFIED |
+| ElectricPotential | VOLT                |   YES  | UNIFIED |
+| ElectricCapacitance | FARAD             |   YES  | UNIFIED |
+| ElectricResistance | OHM                |   YES  | UNIFIED |
+| ElectricConductance | SIEMENS           |   YES  | UNIFIED |
+| MagneticFlux | WEBER                    |   YES  | UNIFIED |
+| MagneticFluxDensity | TESLA             |   YES  | UNIFIED |
+| ElectricInductance | HENRY              |   YES  | UNIFIED |
+| LuminousFlux | LUMEN                    |   YES  | ??? |
+| Illuminance | LUX                       |   YES  | ??? |
+| Radioactivity | BECQUEREL               |   YES  | ??? |
+| RadiationDoseAbsorbed | GRAY            |   YES  | ??? |
+| RadiationDoseEffective | SIEVERT        |   YES  | ??? |
+| CatalyticActivity | KATAL               |   YES  | ??? |
+| Speed | METRE_PER_SECOND                |   YES  | UNIFIED |
+| Acceleration | METRE_PER_SQUARE_SECOND  |   YES  | UNIFIED |
+| Area | SQUARE_METRE                     |   YES  | UNIFIED |
+| Volume | CUBIC_METRE                    |   YES  | UNIFIED |
 
-| Class | Unit | Allowed Characteristic |
-|--------------------------|-----------------------|----------------------------------|
-| Dimensionless | AbstractUnit.ONE                 | UNIFIED |
-| ElectricCurrent | AMPERE                         | UNIFIED |
-| LuminousIntensity | CANDELA                      | ??? |
-| Temperature | KELVIN                             | UNIFIED |
-| Mass | KILOGRAM                                  | UNIFIED |
-| Length | METRE                                   | UNIFIED |
-| AmountOfSubstance | MOLE                         | UNIFIED |
-| Time | SECOND                                    | UNIFIED |
-| Angle | RADIAN                                   | UNIFIED |
-| SolidAngle | STERADIAN                           | UNIFIED |
-| Frequency | HERTZ                                | UNIFIED |
-| Force | NEWTON                                   | UNIFIED |
-| Pressure | PASCAL                                | UNIFIED |
-| Energy | JOULE                                   | UNIFIED |
-| Power | WATT                                     | UNIFIED |
-| ElectricCharge | COULOMB                         | UNIFIED |
-| ElectricPotential | VOLT                         | UNIFIED |
-| ElectricCapacitance | FARAD                      | UNIFIED |
-| ElectricResistance | OHM                         | UNIFIED |
-| ElectricConductance | SIEMENS                    | UNIFIED |
-| MagneticFlux | WEBER                             | UNIFIED |
-| MagneticFluxDensity | TESLA                      | UNIFIED |
-| ElectricInductance | HENRY                       | UNIFIED |
-| LuminousFlux | LUMEN                             | ??? |
-| Illuminance | LUX                                | ??? |
-| Radioactivity | BECQUEREL                        | ??? |
-| RadiationDoseAbsorbed | GRAY                     | ??? |
-| RadiationDoseEffective | SIEVERT                 | ??? |
-| CatalyticActivity | KATAL                        | ??? |
-| Speed | METRE_PER_SECOND                         | UNIFIED |
-| Acceleration | METRE_PER_SQUARE_SECOND           | UNIFIED |
-| Area | SQUARE_METRE                              | UNIFIED |
-| Volume | CUBIC_METRE                             | UNIFIED |
+## API Extension: Quantity Creation
 
+It would be desirable to extend the programming model, such that we can enforce this policy at compile-time:
+
+1) For Unit with fixed characteristic `UNIFIED` use *only*:  
+`ComparableQuantity<Q> Quantities.getQuantity(Number value, Unit<Q> unit)` ... yielding a Quantity of characteristic UNIFIED
+
+2) For Unit with characteristic of either `ABSOLUTE` or `DIFFERENCE` use *only*:  
+`ComparableQuantity<Q> Quantities.getQuantity(Number value, Unit<Q> unit, ArithmeticCharacteristic characteristic)`
 
 
 
