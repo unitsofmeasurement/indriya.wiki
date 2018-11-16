@@ -1,4 +1,8 @@
-Exemplified with `Temperature` but applies more generally. Assuming ArithmeticCharacteristic(UNIFIED, ABSOLUTE, DIFFERENCE) being a property of Quantity.
+Exemplified with `Temperature` but applies more generally. 
+
+## ArithmeticCharacteristic
+
+Assuming ArithmeticCharacteristic(UNIFIED, ABSOLUTE, DIFFERENCE) being a property of `Quantity`.
 
 ```
 public enum ArithmeticCharacteristic {
@@ -6,14 +10,14 @@ public enum ArithmeticCharacteristic {
   /** No arithmetic distinction is made between absolute or difference on quantities 
    * having UNIFIED characteristic, because the physical interpretation is agnostic 
    * to such a distinction. Eg. any quantity of unit KELVIN
-   **/
+   */
   UNIFIED,
   
   /** Special arithmetic rules apply to quantities having ABSOLUTE characteristic, 
    * because the physical interpretation does require to distinguish between 
    * ABSOLUTE vs. DIFFERENCE. <p>
    * eg. an absolute quantity of unit CELSIUS, where 0°C is equivalent 273.15 K
-   **/
+   */
   ABSOLUTE,
   
   /** Special arithmetic rules apply to quantities having ABSOLUTE characteristic, 
@@ -23,8 +27,23 @@ public enum ArithmeticCharacteristic {
    */
   DIFFERENCE
 }
-```
 
+## ArithmeticPolicy
+
+Assuming ArithmeticPolicy(UNIFIED_ONLY, ABSOLUTE_OR_DIFFERENCE) being a property of `Unit`.
+
+```
+public enum ArithmeticPolicy{
+
+  /** Quantities of Units with policy UNIFIED_ONLY can only have UNIFIED characteristic
+   */
+  UNIFIED_ONLY,
+
+  /** Quantities of Units with policy ABSOLUTE_OR_DIFFERENCE can either have ABSOLUTE or 
+   * DIFFERENCE characteristic */
+  ABSOLUTE_OR_DIFFERENCE
+}
+```  
 
 Let
 * scalar ... a number or dimensionless quantity 
