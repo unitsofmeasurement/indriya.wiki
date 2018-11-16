@@ -36,12 +36,12 @@ Assuming ArithmeticPolicy(`UNIFIED_ONLY`, `ABSOLUTE_OR_DIFFERENCE`) being a prop
 ```
 public enum ArithmeticPolicy{
 
-  /** Quantities of Units with policy UNIFIED_ONLY can only have UNIFIED characteristic
-   */
+  /** Quantities of Units with policy UNIFIED_ONLY can only have UNIFIED 
+   * characteristic */
   UNIFIED_ONLY,
 
-  /** Quantities of Units with policy ABSOLUTE_OR_DIFFERENCE can either have ABSOLUTE or 
-   * DIFFERENCE characteristic */
+  /** Quantities of Units with policy ABSOLUTE_OR_DIFFERENCE can either have 
+   * ABSOLUTE or DIFFERENCE characteristic */
   ABSOLUTE_OR_DIFFERENCE
 }
 ```  
