@@ -78,5 +78,5 @@ Assuming commutativity of addition and multiplication, and let
 `1 / U -> yields unit 1/K`  
   
 ## API Extension
-For convenience and usability a new difference operator (other than Quantity#subtract) is required to allow for the intended use-case of generating a DIFFERENCE quantity from 2 ABSOLUTE quantities:
+For convenience and usability a new difference operator (other than Quantity#subtract) is required to allow for the intended use-case of generating a DIFFERENCE quantity from 2 ABSOLUTE quantities:  
 `A - A -> D` ... 5°C_abs - 4°C_abs = 1°C_dif ... new API !
