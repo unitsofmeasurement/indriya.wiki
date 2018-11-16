@@ -147,7 +147,7 @@ For convenience and usability a new difference operator (other than Quantity#sub
 | Area | SQUARE_METRE                     |   YES  | UNIFIED_ONLY|
 | Volume | CUBIC_METRE                    |   YES  | UNIFIED_ONLY|
 
-## API Extension: Quantity Creation
+## API Extension: Quantity Creation 
 
 It would be desirable to extend the programming model, such that we can enforce this policy at compile-time, but this example does not:
 
@@ -158,11 +158,32 @@ It would be desirable to extend the programming model, such that we can enforce 
 `Quantities.getQuantity(Number, Unit, ArithmeticCharacteristic)` ... Quantity w/ either ABS. or DIF. characteristic 
 
 ### Examples utilizing checks at run-time
-Quantities.getQuantity(5, KELVIN) ... OK  
-Quantities.getQuantity(5, KELVIN, ABSOLUTE) ... IllegalArgumentException  
+`Quantities.getQuantity(5, KELVIN)` ... OK  
+`Quantities.getQuantity(5, KELVIN, ABSOLUTE)` ... IllegalArgumentException  
 
-Quantities.getQuantity(5, CELSIUS) ... IllegalArgumentException   
-Quantities.getQuantity(5, KELVIN, ABSOLUTE) ... OK  
+`Quantities.getQuantity(5, CELSIUS)` ... IllegalArgumentException   
+`Quantities.getQuantity(5, CELSIUS, ABSOLUTE)` ... OK  
+
+## API Extension: Quantity Creation w/o exposing the new enums to the API
+
+1) For Unit with policy `UNIFIED_ONLY` use:  
+`Quantities.getQuantity(Number, Unit)` ... a Quantity w/ characteristic UNIFIED 
+
+2) For Unit with policy `ABSOLUTE_OR_DIFFERENCE` use:  
+`Quantities.getAbsoluteQuantity(Number, Unit)` ... Quantity w/ ABSOLUTE characteristic 
+`Quantities.getDifferenceQuantity(Number, Unit)` ... Quantity w/ DIFFERENCE characteristic 
+
+### Examples utilizing checks at run-time
+`Quantities.getQuantity(5, KELVIN)` ... OK  
+`Quantities.getAbsoluteQuantity(5, KELVIN)` ... IllegalArgumentException  
+`Quantities.getDifferenceQuantity(5, KELVIN)` ... IllegalArgumentException  
+
+`Quantities.getQuantity(5, CELSIUS)` ... IllegalArgumentException   
+`Quantities.getAbsoluteQuantity(5, CELSIUS)` ... OK  
+`Quantities.getDifferenceQuantity(5, CELSIUS)` ... OK  
+
+
+
 
 
 
