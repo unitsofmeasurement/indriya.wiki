@@ -84,4 +84,49 @@ Assuming commutativity of addition and multiplication, and let
   
 ## API Extension
 For convenience and usability a new difference operator (other than Quantity#subtract) is required to allow for the intended use-case of generating a DIFFERENCE quantity from 2 ABSOLUTE quantities:  
-`A - A -> D` ... 5°C_abs - 4°C_abs = 1°C_dif ... new API !
+`A - A -> D` ... 5°C_abs - 4°C_abs = 1°C_dif  
+&nbsp;&nbsp;&nbsp;&nbsp; Note: new API !
+
+## Units and Characteristics
+
+### System Units 
+
+| Class | Unit | Allowed Characteristic |
+|--------------------------|-----------------------|----------------------------------|
+| Dimensionless | AbstractUnit.ONE                 | UNIFIED |
+| ElectricCurrent | AMPERE                         | UNIFIED |
+| LuminousIntensity | CANDELA                      | ??? |
+| Temperature | KELVIN                             | UNIFIED |
+| Mass | KILOGRAM                                  | UNIFIED |
+| Length | METRE                                   | UNIFIED |
+| AmountOfSubstance | MOLE                         | UNIFIED |
+| Time | SECOND                                    | UNIFIED |
+| Angle | RADIAN                                   | UNIFIED |
+| SolidAngle | STERADIAN                           | UNIFIED |
+| Frequency | HERTZ                                | UNIFIED |
+| Force | NEWTON                                   | UNIFIED |
+| Pressure | PASCAL                                | UNIFIED |
+| Energy | JOULE                                   | UNIFIED |
+| Power | WATT                                     | UNIFIED |
+| ElectricCharge | COULOMB                         | UNIFIED |
+| ElectricPotential | VOLT                         | UNIFIED |
+| ElectricCapacitance | FARAD                      | UNIFIED |
+| ElectricResistance | OHM                         | UNIFIED |
+| ElectricConductance | SIEMENS                    | UNIFIED |
+| MagneticFlux | WEBER                             | UNIFIED |
+| MagneticFluxDensity | TESLA                      | UNIFIED |
+| ElectricInductance | HENRY                       | UNIFIED |
+| LuminousFlux | LUMEN                             | ??? |
+| Illuminance | LUX                                | ??? |
+| Radioactivity | BECQUEREL                        | ??? |
+| RadiationDoseAbsorbed | GRAY                     | ??? |
+| RadiationDoseEffective | SIEVERT                 | ??? |
+| CatalyticActivity | KATAL                        | ??? |
+| Speed | METRE_PER_SECOND                         | UNIFIED |
+| Acceleration | METRE_PER_SQUARE_SECOND           | UNIFIED |
+| Area | SQUARE_METRE                              | UNIFIED |
+| Volume | CUBIC_METRE                             | UNIFIED |
+
+
+
+
