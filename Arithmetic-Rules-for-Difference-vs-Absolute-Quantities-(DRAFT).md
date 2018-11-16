@@ -2,7 +2,7 @@ Exemplified with `Temperature` but applies more generally.
 
 ## ArithmeticCharacteristic
 
-Assuming ArithmeticCharacteristic(UNIFIED, ABSOLUTE, DIFFERENCE) being a property of `Quantity`.
+Assuming ArithmeticCharacteristic(`UNIFIED`, `ABSOLUTE`, `DIFFERENCE`) being a property of `Quantity`.
 
 ```
 public enum ArithmeticCharacteristic {
@@ -31,7 +31,7 @@ public enum ArithmeticCharacteristic {
 
 ## ArithmeticPolicy
 
-Assuming ArithmeticPolicy(UNIFIED_ONLY, ABSOLUTE_OR_DIFFERENCE) being a property of `Unit`.
+Assuming ArithmeticPolicy(`UNIFIED_ONLY`, `ABSOLUTE_OR_DIFFERENCE`) being a property of `Unit`.
 
 ```
 public enum ArithmeticPolicy{
