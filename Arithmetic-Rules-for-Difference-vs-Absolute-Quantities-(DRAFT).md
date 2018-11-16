@@ -27,6 +27,7 @@ public enum ArithmeticCharacteristic {
    */
   DIFFERENCE
 }
+```
 
 ## ArithmeticPolicy
 
