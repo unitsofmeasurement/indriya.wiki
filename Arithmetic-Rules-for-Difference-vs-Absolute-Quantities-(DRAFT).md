@@ -50,7 +50,7 @@ Let
 * scalar ... a number or dimensionless quantity 
 * A ... absolute Quantity type, exemplified with `CELSIUS`, unit `°C_abs`
 * D ... difference Quantity type, exemplified with `CELSIUS`, unit `°C_dif` 
-* U ... Quantity type with 'unified' arithmetic characteristics exemplified with `KELVIN` 
+* U ... Quantity type with 'unified' arithmetic characteristic exemplified with `KELVIN` 
 
 ## Quantity Conversion (pseudo-code)
 
