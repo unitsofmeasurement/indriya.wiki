@@ -20,7 +20,7 @@ public enum ArithmeticCharacteristic {
    */
   ABSOLUTE,
   
-  /** Special arithmetic rules apply to quantities having ABSOLUTE characteristic, 
+  /** Special arithmetic rules apply to quantities having DIFFERENCE characteristic, 
    * because the physical interpretation does require to distinguish between 
    * ABSOLUTE vs. DIFFERENCE. <p>
    * eg. a difference quantity of unit CELSIUS, where 0°C is equivalent 0 K
