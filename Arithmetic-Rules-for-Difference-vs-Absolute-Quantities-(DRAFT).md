@@ -179,8 +179,8 @@ Variant to 'Quantity Creation 1' w/o exposing `ArithmeticCharacteristic` to the 
 
 ### Examples utilizing checks at run-time
 `Quantities.getQuantity(5, KELVIN)` ... OK  
-`Quantities.getAbsoluteQuantity(5, KELVIN)` ... IllegalArgumentException  
-`Quantities.getDifferenceQuantity(5, KELVIN)` ... IllegalArgumentException  
+`Quantities.getAbsoluteQuantity(5, KELVIN)` ... IllegalArgumentException or OK ??? 
+`Quantities.getDifferenceQuantity(5, KELVIN)` ... IllegalArgumentException or OK ???
 
 `Quantities.getQuantity(5, CELSIUS)` ... IllegalArgumentException   
 `Quantities.getAbsoluteQuantity(5, CELSIUS)` ... OK  
