@@ -1,3 +1,9 @@
+**Note:** This draft was superseded by this [Wiki Page](https://github.com/unitsofmeasurement/unit-api/wiki/Arithmetic-rules-for-Difference-versus-Absolute-quantities).
+
+The content of this page can be safely removed.
+    
+***
+
 Exemplified with `Temperature` but applies more generally. 
 
 ## ArithmeticCharacteristic
